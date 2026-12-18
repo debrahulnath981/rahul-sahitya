@@ -1,4 +1,6 @@
-<!doctype html><html lang="bn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>রাহুল দেবনাথ | অদ্ভুত ঝাড়গ্রাম ও বাংলা সাহিত্য — Rahul Debnath</title>
+<!doctype html><html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>রাহুল দেবনাথ | অদ্ভুত ঝাড়গ্রাম ও বাংলা সাহিত্য — Rahul Debnath</title>
 <meta name="description" content="রাহুল দেবনাথ (Rahul Debnath)-এর বাংলা সাহিত্য ও অদ্ভুত ঝাড়গ্রাম (Adbhut Jhargram)। ঝাড়গ্রাম, Sadhu Ramchand Murmu University of Jhargram, শালবন, বন্ধুত্ব ও বিশ্ববিদ্যালয় জীবনের স্মৃতিকথা পড়ুন।">
 <meta name="author" content="Rahul Debnath (রাহুল দেবনাথ)">
 <meta name="robots" content="index, follow">
@@ -17,6 +19,8 @@
 
 .brand{display:flex;align-items:center;gap:15px}.brand img{width:64px;height:64px;border-radius:50%;object-fit:cover}.intro{padding:48px 0 32px;text-align:center}.intro h1{margin:8px 0}.intro p{max-width:620px;margin:12px auto}.library-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:28px}.library-grid article{border:0;padding:0;min-width:0}.cover-link{display:block;background:#e9e5d7;aspect-ratio:3/4;overflow:hidden;border:1px solid #d5d0c0;border-radius:3px}.library-grid article img{width:100%;height:100%;max-height:none;object-fit:contain;display:block}.library-grid h3{margin:10px 0 3px;font-size:1.15em}.library-grid p{font-size:.9em;margin:4px 0}.back{display:inline-block;margin:20px 0}.detail #hero{padding:4%}.detail #hero img{transform:none}.placeholder-cover{display:grid;place-items:center;height:100%;padding:20px;text-align:center;background:#e7e5d8;color:#143c32}.brand b{font-size:1.4em}@media(max-width:700px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.brand img{width:48px;height:48px}.intro{padding:26px 0}.detail #hero img{width:160px}}
 </style>
+</head>
+<body>
 <header><a class="brand" href="#"><img src="literary.svg" alt="সাহিত্যচর্চার প্রতীক"><b>রাহুল দেবনাথ</b></a><nav><a href="#"></a><a href="#writing" data-cat="বই">বই</a><a href="#writing" data-cat="কবিতা">কবিতা</a><a href="#writing" data-cat="গল্প">গল্প</a><a href="#writing" data-cat="ভ্রমণকাহিনি">ভ্রমণকাহিনি</a><a href="#writing" data-cat="ব্লগ">ব্লগ</a><a href="#about">লেখক</a><a id="contact" hidden>যোগাযোগ ↗</a></nav></header>
 <main><div id="home"><div class="intro"><small>সাহিত্য ও লেখালেখি</small><h1>শব্দের আঙিনায়</h1><p>বই, কবিতা, গল্প, ভ্রমণকাহিনি ও জীবনের নানা অনুভূতির একটি ব্যক্তিগত সংগ্রহ। <a href="adbhut-jhargram.html"><u>অদ্ভুত ঝাড়গ্রাম (Adbhut Jhargram)</u></a> — রাহুল দেবনাথের বাংলা স্মৃতিকথা।</p></div></div><div id="bookDetail" class="detail" hidden><a class="back" href="#writing">← লেখালেখিতে ফিরুন</a><div id="hero"><div><small>প্রকাশিত বই　 /　 স্মৃতিকথা</small><h1>অদ্ভুত ঝাড়গ্রাম</h1><div class="sub">একটি শহর, দুটি বছর এবং অসংখ্য স্মৃতি</div><p>বৃষ্টিভেজা এক অচেনা শহর। মেসের নতুন ঠিকানা। আর শালবনের ফাঁকে ফাঁকে একটু একটু করে গড়ে ওঠা এক আপন জগৎ।</p><div class="actions"><a class="btn" href="#p3">পড়া শুরু করুন →</a><a href="book.pdf" download="Adbhut_Jhargram.pdf">পিডিএফ ডাউনলোড ↓</a></div></div><a href="#p1"><img src="cover.jpg" alt="অদ্ভুত ঝাড়গ্রাম বইয়ের প্রচ্ছদ"></a></div>
 <section id="chapters"><div class="row"><h2>সূচিপত্র</h2><a href="book.pdf">মূল পিডিএফ ↗</a></div><div class="grid" id="list"></div></section></div>
@@ -40,4 +44,6 @@ if(p){$('number').textContent=p.category;add(c,'h2',p.title);if(p.image&&safe(p.
 else{$('number').textContent=bn(n)+' / ২৪';$('page').src='p'+n+'.webp';$('page').alt='অদ্ভুত ঝাড়গ্রাম পৃষ্ঠা '+bn(n);$('next').disabled=n==24;$('prev').disabled=n==1;for(let [k,d] of [['prev',-1],['next',1]])$(k).onclick=()=>{history.replaceState(null,'','#p'+(n+d));route()}}
 if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
 $('closeBtn').onclick=()=>dlg.close();dlg.onclose=()=>{if(/^#p\d+$/.test(location.hash)){location.hash='book-adbhut'}else if(/^#post-/.test(location.hash)){location.hash='writing'}};window.onhashchange=route;route()
-</script></html>
+</script>
+</body>
+</html>
